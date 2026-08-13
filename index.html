@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talaba AI - Dashboard</title>
+    <!-- FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- خط Tajawal -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- المحتوى الرئيسي -->
+        <main class="main-content">
+            <!-- الشريط العلوي -->
+            <header class="top-header">
+                <div class="user-actions">
+                    <button class="icon-circle glow-card"><i class="fa-regular fa-bell"></i></button>
+                    <button class="icon-circle glow-card"><i class="fa-regular fa-user"></i></button>
+                </div>
+                <div class="welcome-text">
+                    <h1>مرحبا مجددا 👋 NAME</h1>
+                    <p>نظم دراستك ابني مستقبلك</p>
+                </div>
+            </header>
+
+            <!-- الكروت الأربعة المحدثة -->
+            <section class="cards-grid">
+                <!-- بطاقة النتائج -->
+                <div class="card glow-card">
+                    <div class="card-header-inner">
+                        <i class="fa-solid fa-chart-line card-icon text-cyan"></i>
+                        <h3>النتائج</h3>
+                    </div>
+                    <div class="card-body-inner">
+                        <div class="stat-number">88%</div>
+                        <p class="stat-desc">معدل الدرجات هذا الفصل <span class="trend positive"><i class="fa-solid fa-arrow-up"></i> +5%</span></p>
+                    </div>
+                </div>
+
+                <!-- بطاقة الالتزام -->
+                <div class="card glow-card">
+                    <div class="card-header-inner">
+                        <i class="fa-solid fa-fire card-icon text-orange"></i>
+                        <h3>الالتزام</h3>
+                    </div>
+                    <div class="card-body-inner">
+                        <div class="stat-number">5 أيام 🔥</div>
+                        <div class="mini-progress-bar">
+                            <div class="progress-fill" style="width: 80%;"></div>
+                        </div>
+                        <p class="stat-desc">سلسلة الدراسة المتواصلة</p>
+                    </div>
+                </div>
+
+                <!-- بطاقة نقاط الضعف -->
+                <div class="card glow-card">
+                    <div class="card-header-inner">
+                        <i class="fa-solid fa-triangle-exclamation card-icon text-red"></i>
+                        <h3>نقاط الضعف</h3>
+                    </div>
+                    <div class="card-body-inner">
+                        <div class="badge-tag">الرياضيات - المتسلسلات</div>
+                        <p class="stat-desc">تحتاج إلى 45 دقيقة مراجعة إضافية</p>
+                    </div>
+                </div>
+
+                <!-- بطاقة ساعات الدراسة -->
+                <div class="card glow-card">
+                    <div class="card-header-inner">
+                        <i class="fa-regular fa-clock card-icon text-green"></i>
+                        <h3>ساعات الدراسة</h3>
+                    </div>
+                    <div class="card-body-inner">
+                        <div class="stat-number">14.5 <span class="unit">ساعة</span></div>
+                        <p class="stat-desc">المجموع هذا الأسبوع (الهدف: 20س)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- قسم نشاطك الدراسي -->
+            <section class="chart-section glow-card">
+                <div class="chart-header">
+                    <div class="dropdown">
+                        <span>أسبوعي <i class="fa-solid fa-chevron-down"></i></span>
+                    </div>
+                    <h3>نشاطك الدراسي</h3>
+                </div>
+
+                <div class="chart-body">
+                    <div class="chart-row">
+                        <span class="day">السبت</span>
+                        <div class="bar-bg"><div class="bar fill-green" style="width: 85%;"></div></div>
+                        <span class="time">2 سا</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الأحد</span>
+                        <div class="bar-bg"><div class="bar fill-orange" style="width: 60%;"></div></div>
+                        <span class="time">1.5 سا</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الإثنين</span>
+                        <div class="bar-bg"><div class="bar fill-red-orange" style="width: 30%;"></div></div>
+                        <span class="time">45 د</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الثلاثاء</span>
+                        <div class="bar-bg"><div class="bar fill-orange-light" style="width: 40%;"></div></div>
+                        <span class="time">45 د</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الأربعاء</span>
+                        <div class="bar-bg"><div class="bar fill-red" style="width: 10%;"></div></div>
+                        <span class="time">10 د</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الخميس</span>
+                        <div class="bar-bg"><div class="bar fill-green" style="width: 75%;"></div></div>
+                        <span class="time">1.5 سا</span>
+                    </div>
+
+                    <div class="chart-row">
+                        <span class="day">الجمعة</span>
+                        <div class="bar-bg"><div class="bar fill-green" style="width: 90%;"></div></div>
+                        <span class="time">2 سا</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- القائمة الجانبية -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Talaba AI <i class="fa-solid fa-graduation-cap"></i></h2>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i> الرئيسية</a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-kite"></i> المساعد الذكي</a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-newspaper"></i> الاختبارات</a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-calendar-days"></i> جدول التنظيم</a>
+
+                <div class="divider"></div>
+
+                <a href="#" class="nav-item"><i class="fa-solid fa-gear"></i> الإعدادات</a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-circle-question"></i> المساعدة</a>
+                <a href="#" class="nav-item"><i class="fa-regular fa-user"></i> الحساب</a>
+            </nav>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
